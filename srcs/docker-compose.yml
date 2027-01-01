@@ -30,7 +30,6 @@ services:
     secrets:
       - credentials
       - db_password
-      - db_root_password
     restart: always
 
   mariadb:

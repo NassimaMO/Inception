@@ -23,7 +23,7 @@ state:
 
 network:
 	docker network ls
-	docker network inspect inception
+	docker network inspect srcs_inception
 
 volumes:
 	docker volume ls
